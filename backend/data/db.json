@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "id": "8b09d820-81ff-4d05-b521-fb8db2e67f56",
+      "name": "neha",
+      "email": "neha@gmail.com",
+      "college": "sgbit",
+      "track": "Web Dev",
+      "streak": 0,
+      "completed_days": [],
+      "last_completed_date": null,
+      "password": "$2b$10$Gnu1uyJUIgPDlbvZ1Lu9LObtE8pFBfqhJ1r7SymmYUHMgbdjiSjsa",
+      "created_at": "2026-08-08T11:29:37.738Z",
+      "xp": 0,
+      "mission_steps": {}
+    },
+    {
+      "id": "c32281a1-17e0-4d79-9f3f-e0da43fb957f",
+      "name": "mithali",
+      "email": "mit@gmail.com",
+      "college": "sgbit",
+      "track": "AI / ML",
+      "streak": 0,
+      "completed_days": [],
+      "last_completed_date": null,
+      "password": "$2b$10$UeLyHJSCyC6iLKrFfo3TaesGBb2Q0Eepn6j12kHm0nttD7osHPZ12",
+      "created_at": "2026-08-08T12:19:58.204Z",
+      "xp": 0,
+      "mission_steps": {}
+    }
+  ],
+  "challenges": []
+}

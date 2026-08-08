@@ -1,0 +1,13 @@
+ABTalks - START HERE
+
+1. Open this folder in VS Code.
+2. Open Terminal 1:
+   npm install
+3. Terminal 1:
+   npm run server
+4. Open Terminal 2:
+   npm run dev
+5. Open http://localhost:5173
+6. Use Create account first if your email is not already in backend/data/db.json.
+
+Do NOT paste your password into the browser console.
